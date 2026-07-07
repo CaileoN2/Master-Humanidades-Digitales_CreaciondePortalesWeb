@@ -1,0 +1,227 @@
+@font-face {
+    font-family: "Roboto";
+    src: url(fonts/Roboto-Regular.ttf) format("truetype");
+}
+@font-face {
+    font-family: "Arial";
+    src: url(fonts/arial.ttf) format("truetype");
+}
+/*La tipografia de la web capturada a través de la extensión de chrome es Elena. Mija en el título. Se ha copiado el codigo de la web de adobe para Elena. Mija sale de pago */
+@font-face {
+    font-family: "serif";
+    src: url(fonts/PTSerif-Regular.ttf) format("truetype");
+}
+
+:root {
+    --fondo: #D33a2C;
+    --principal: #333333;
+    --secundario: #fff;
+}
+
+body {
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    background-color: var(--fondo);
+    font-family: Roboto, Arial, serif;
+}
+
+header nav {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+header nav a {
+    margin: 20px;
+    font-family: Roboto, Arial, serif;
+    font-weight: normal;
+    padding: 0.5em;
+    border: 2px solid var(--secundario);
+    border-radius: 5px;
+    color: var(--secundario);
+    text-decoration: none;
+}
+
+header nav a:visited {
+    color: var(--secundario);
+    text-decoration: none;
+}
+
+div {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-content: center;
+    align-items:stretch;
+    flex-wrap: nowrap;
+    padding: 2em;
+    background-color: var(--secundario);
+    color: var(--fondo);
+}
+
+div nav ul {
+    flex: 1;
+    list-style-type: none;
+    text-decoration: none;
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    padding-top: 7.5em;
+    margin-right: 5em;
+    margin-left: 1em;
+    align-content: left;
+    line-height: 3em;
+}
+
+div nav li a:link, a:visited, a:active {
+    color: var(--fondo);
+    text-decoration: none;  
+}
+
+div section {  
+    flex: 3;
+    max-width: 800px;
+    background-color: var(--secundario);
+    color: black;
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    line-height: 2em;
+}
+
+div section header {
+    display: flex;
+    flex-direction: column;
+    margin-top: 1.2em;
+    margin-bottom: 1.2em;
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    font-weight: bolder;
+    font-size: 1em;
+    text-align: center;
+    color: var(--principal);
+    background-color: var(--secundario);
+}
+
+hr {
+    height: 1px;
+    width: 100%;
+    background-color: grey;
+}
+
+section p {
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    font-weight: normal;
+    font-style: oblique;
+    font-size: medium;
+    text-align: justify;
+}
+
+section p span {
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    font-style: normal;
+    font-size: medium;
+    text-transform: uppercase;
+    color: grey;
+}
+
+article p {
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    font-style: normal;
+    font-size: medium; 
+    text-align: left;  
+}
+
+aside {
+    flex: 1;
+    align-items: center;
+    max-width: 250px;
+    margin: 2em;
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    line-height: 1.5em;
+}
+
+aside article figure img {
+    background-color: var(--fondo);
+    border-radius: 20px;
+    margin: 0 auto;
+}
+
+aside article h3{
+    text-transform: uppercase;
+    text-align: justify; 
+    color: grey;
+}
+
+aside article p {
+    color: grey;
+}
+
+aside #reading {
+    background-color: #eee;
+    border-radius: 20px;
+    padding: 10px 10px;
+}
+
+aside #reading p {
+    color: black;
+}
+
+aside #reading img {
+    margin-right: 5px;
+}
+
+aside #reading a:visited {
+    color: blue;
+}
+
+aside #submit {
+    background-color: #eee;
+    border-radius: 20px;
+    padding: 20px 10px;
+    margin-top: 20px;
+}
+
+aside #submit p {
+    color: black;
+}
+
+aside h2 {
+    color: var(--fondo);
+    border-bottom: 2px solid var(--fondo);
+    border-bottom-width: medium;
+    text-transform: uppercase;
+    font-size: medium;
+}
+
+aside #submit a {
+    background-color: var(--secundario);
+    border: 1px solid grey;
+    border-radius: 0.2em;
+    padding: 7px;
+    text-decoration: none;    
+}
+aside #submit a:visited {
+    color:blue;
+    text-decoration: none;  
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    background-color: var(--fondo);
+    font-family: elena-web-basic, serif, Roboto, Arial;
+    color: var(--secundario);
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer nav a {
+    padding: 10px;
+}
+
+footer a:visited {
+    color: var(--secundario);
+}

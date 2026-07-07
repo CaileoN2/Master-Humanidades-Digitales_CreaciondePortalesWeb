@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidiverd</title>
+  <meta name="description" content="Contenido audiovisual entretenido y educativo">
+  <meta name="keyword" content="educación, peliculas, series, entretenimiento">
+  <meta name="author" content="Noelia Castillo">
+  <!--Hojas estilo CSS web e impresión añadir cuando se tengan-->
+  <link href="styles.css" rel="stylesheet" type="text/css" media="screen">
+  <link href="styles-print.css" rel="stylesheet" type="text/css" media="print">
+  <link href="images/icon.ico" rel="icon" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <h1>Vidiverd</h1>
+    <p>Visualiza, entretente y aprende.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Filosofía</h2>
+      <!--Lista horizontal navegación-->
+      <p>Nuestra última integración es la serie sobre Freud de Netflix. Puedes ver el tráiler a continuación y además puedes escuchar una entrevista que se le hizo en 1938 la BBC.</p>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/VQfcZ9Ak2nU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      <audio controls preload="none">
+        <source src="audios/freudbbc.mp3" type="audio/mpeg">
+        <source src="audios/freudbbc.wma" type="audio/wma">
+        El navegador no puede reproducir el audio.
+      </audio>
+      
+      <table border="1" summary="Tabla donde se muestra la ficha de la series Freud">
+        <tr>
+          
+          <th>Serie</th>
+          <td colspan="3"><um>Freud</um></td>
+          
+        </tr>
+        <tr>
+         
+          <th>Episodios</th>
+          <td colspan="3">8 en total (primera temporada)</td>
+          
+        </tr>
+        <tr>
+          
+          <th>Estreno</th>
+          <td colspan="3">23 marzo 2020</td>
+          
+        </tr>
+        <tr>
+          
+          <th>Idioma</th>
+          <td>Alemán</td>
+          <td>Español</td>
+          <td>Otros</td>
+          
+        </tr>
+        <tr>
+          
+          <th>Duración</th>
+          <td colspan="3">57 minutos</td>
+          
+        </tr>
+        <tr>
+          
+        <th>Temática</th>
+        <td>Filosofía</td>
+        <td>Historia</td>
+        <td></td>
+
+        </tr>
+        <tr>
+
+          <th>Materias</th>
+          <td>Psicoanálisis</td>
+          <td>Teoría Crítica</td>
+          <td>Escuela de Fráncfort</td>
+
+        </tr>
+        <tr>
+
+          <th>Figuras importantes</th>
+          <td>Sigmund Freud</td>
+          <td>Arthur Schnitzler</td>
+          <td>Francisco José I de Austria</td>
+
+        </tr>
+        <tr>
+          
+          <th>Dónde ver</th>
+          <td><a href="https://www.netflix.com/title/80209184" target="_blank" title="Ir al episodio en Netflix">Netflix</a></td>
+          <td></td>
+          <td></td>
+          
+        </tr>
+      </table>
+      </setion>
+      <aside>
+        <!--CSS Lista sin viñetas-->
+        <a id="colaborar"></a>
+        <h2>¿Cómo colaborar?</h2>
+        <p>En Vidiverd nuestra prioridad es llevar al usuario lo que el usuario quiere. Por ello nos encantaría poder leer vuestras opiniones o cualquier sugerencia de contenido. No dudes en rellenar el siguiente formulario:</p>
+        <form action="commentarios.php" method="post">
+          <ul style=list-style-type:none>
+            <li><label for="text" name="nombre" size="50" placeholder="Escriba su nombre">Nombre:</label> <input type="text" id="nombre" name="nombre"></li>
+            <li><label for="mail">Correo electrónico:</label> <input type="email" id="mail" name="email"></li>
+            <li><label for="vidiverdcomment">Comentario:</label></li>
+            <li><textarea id="vidiverdcomment" name="vidiverdcomment" rows="10" cols="40"></textarea></li>
+            <li><input type="submit" value="Enviar"></li>
+          </ul>
+        </form>
+      </aside>
+  </main>
+
+  <hr>
+  <footer>
+    <!--CSS viñetas listas horizontal-->
+    <ul>
+      <li>
+        <h5>Vidiverd</h5>
+        <ul>
+          <li><a href="index.html#inicio" title="Ir al inicio">Inicio</a></li>
+          <li><a href="#quees" title="ir a la sección ¿Qué es Vidiverd?">¿Qué es?</a></li>
+          <li><a href="#comofunciona" title="Ir a la sección ¿Cómo funciona Vidiverd?">¿Cómo funciona?</a></li>
+          <li><a href="#colaborar" title="Ir a la sección ¿Cómo colaborar?">¿Cómo colaborar?</a></li>
+        </ul>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <h5>Contenido</h5>
+        <ul>
+          <li>Película</li>
+          <li><a href="series.html" title="Ir a series">Serie</a></li>
+          <li>Corto</li>
+          <li>Documental</li>
+        </ul>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <h5>Temáticas</h5>
+        <ul>
+          <li>Historia</li>
+          <li>Arte</li>
+          <li>Literatura</li>
+          <li>Filosofía</li>
+        </ul>
+      </li>
+    </ul>
+    <!--Div mas CSS-->
+    <ul>
+      <li>Preguntas frecuentes</li>
+      <li>Conócenos</li>
+      <li><a href="mailto:contacto@vidiverd.es">Contactar</a></li>
+      <li>Política de cookies</li>
+      <li>Política de privacidad</li>
+    </ul>
+    <p>Copyright &copy; 2021 Vidiverd</p>
+
+  </footer>
+</body>
+
+</html>

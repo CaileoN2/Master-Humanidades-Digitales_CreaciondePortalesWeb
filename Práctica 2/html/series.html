@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vidiverd</title>
+  <meta name="description" content="Contenido audiovisual entretenido y educativo">
+  <meta name="keyword" content="educación, peliculas, series, entretenimiento">
+  <meta name="author" content="Noelia Castillo">
+  <!--Hojas estilo CSS web e impresión añadir cuando se tengan-->
+  <link href="styles.css" rel="stylesheet" type="text/css" media="screen">
+  <link href="styles-print.css" rel="stylesheet" type="text/css" media="print">
+  <link href="images/icon.ico" rel="icon" type="image/x-icon">
+</head>
+
+<body>
+  <header>
+    <h1>Vidiverd</h1>
+    <p>Visualiza, entretente y aprende.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Series</h2>
+      <p>Tenemos series de las diferentes temáticas</p>
+      <!--Lista horizontal navegación-->
+      <ul>
+        <li><a href="serieshistoria.html" title="Ir a series de historia">Historia</a></li>
+        <li>Arte</li>
+        <li>Literatura</li>
+        <li><a href="seriesfilosofia.html" title="Ir a series de filosofía">Filosofía</a></li>
+      </ul>
+      <p>Una de las series con una gran cantidad de referencias históricas, literarias, artísticas y filosóficas es <em>El Ministerio del Tiempo</em> en donde el creador, Javier Olivares, da vida a grandes figuras emblemáticas de España.</p>
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/vaWMrcfzyG0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </setion>
+      <aside>
+        <!--CSS Lista sin viñetas-->
+        <a id="colaborar"></a>
+        <h2>¿Cómo colaborar?</h2>
+        <p>En Vidiverd nuestra prioridad es llevar al usuario lo que el usuario quiere. Por ello nos encantaría poder leer vuestras opiniones o cualquier sugerencia de contenido. No dudes en rellenar el siguiente formulario:</p>
+        <form action="commentarios.php" method="post">
+          <ul style=list-style-type:none>
+            <li><label for="text" name="nombre" size="50" placeholder="Escriba su nombre">Nombre:</label> <input type="text" id="nombre" name="nombre"></li>
+            <li><label for="mail">Correo electrónico:</label> <input type="email" id="mail" name="email"></li>
+            <li><label for="vidiverdcomment">Comentario:</label></li>
+            <li><textarea id="vidiverdcomment" name="vidiverdcomment" rows="10" cols="40"></textarea></li>
+            <li><input type="submit" value="Enviar"></li>
+          </ul>
+        </form>
+      </aside>
+  </main>
+
+  <hr>
+  <footer>
+    <!--CSS viñetas listas horizontal-->
+    <ul>
+      <li>
+        <h5>Vidiverd</h5>
+        <ul>
+          <li><a href="index.html#inicio" title="Ir al inicio">Inicio</a></li>
+          <li><a href="index.html#quees" title="ir a la sección ¿Qué es Vidiverd?">¿Qué es?</a></li>
+          <li><a href="index.html#comofunciona" title="Ir a la sección ¿Cómo funciona Vidiverd?">¿Cómo funciona?</a></li>
+          <li><a href="index.html#colaborar" title="Ir a la sección ¿Cómo colaborar?">¿Cómo colaborar?</a></li>
+        </ul>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <h5>Contenido</h5>
+        <ul>
+          <li>Película</li>
+          <li><a href="series.html" title="Ir a series">Serie</a></li>
+          <li>Corto</li>
+          <li>Documental</li>
+        </ul>
+      </li>
+    </ul>
+    <ul>
+      <li>
+        <h5>Temáticas</h5>
+        <ul>
+          <li>Historia</li>
+          <li>Arte</li>
+          <li>Literatura</li>
+          <li>Filosofía</li>
+        </ul>
+      </li>
+    </ul>
+    <!--Div mas CSS-->
+    <ul>
+      <li>Preguntas frecuentes</li>
+      <li>Conócenos</li>
+      <li><a href="mailto:contacto@vidiverd.es">Contactar</a></li>
+      <li>Política de cookies</li>
+      <li>Política de privacidad</li>
+    </ul>
+    <p>Copyright &copy; 2021 Vidiverd</p>
+
+  </footer>
+</body>
+
+</html>

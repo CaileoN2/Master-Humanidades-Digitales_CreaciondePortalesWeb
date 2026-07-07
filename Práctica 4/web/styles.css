@@ -1,0 +1,135 @@
+html {
+    height: 100%;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: repeat(5, auto);
+    grid-template-areas: 
+    "header"
+    "section"
+    "aside"
+    "nav"
+    "footer";
+    margin: 0;
+    height: 100%;
+}
+
+header {
+    grid-area: header;
+    background-color: red;
+}
+
+section {
+    grid-area: section;
+    padding: 1em;
+}
+
+aside {
+    grid-area: aside;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+nav {
+    grid-area: nav;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+nav a {
+    color: red;
+    line-height: 2em;
+    text-decoration-line: none;
+}
+
+footer {
+    grid-area: footer;
+    background-color: red;
+}
+
+footer nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+footer nav a {
+    color: white;
+    text-decoration-line: underline;
+    padding: 1em;
+}
+
+img {
+    width: 325px;
+}
+
+h1 {
+    font-size: 2em;
+    text-align: center;
+}
+
+
+@media screen and (min-width: 768px) {
+    body {
+        grid-template-columns: 1fr 3fr;
+        grid-template-rows: auto 1fr auto auto;
+        grid-template-areas:
+          "header header"
+          "nav section"
+          "aside aside"
+          "footer footer";
+        grid-column-gap: 1%;
+        
+        }
+    nav {
+        justify-content: center; 
+    }
+    aside {
+        display: flex;
+        flex-direction: row;
+        flex: 1;
+        justify-content: space-evenly;
+
+    }
+    aside figure img {
+        padding: 5px 10px 5px 10px;
+        margin: 2px;
+        display: inline-block;
+        width: 250px;
+
+    }
+
+}
+
+@media screen and (min-width: 992px) {
+    body {
+        height: 100%;
+        grid-template-columns: 1fr 3fr 1fr;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas: 
+        "header header header"
+        "nav section aside"
+        "footer footer footer";
+        grid-column-gap: 1%;
+    }
+
+    aside {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    aside figure img {
+        width: 250px;
+    }
+
+
+
+
+
+} 
